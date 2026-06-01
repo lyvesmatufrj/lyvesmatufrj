@@ -8,6 +8,7 @@ I work across quantitative problem solving, reproducible analysis and technical 
 
 - Data Science and Statistical Modeling
 - Machine Learning and model evaluation
+- Generalized Linear Models
 - Scientific Computing with Python
 - Time Series and Dynamic Models
 - Generative Models for Porous Media
@@ -21,7 +22,9 @@ Python | R | SQL | Git | LaTeX | pandas | NumPy | scikit-learn | PyTorch | stats
 
 | Area | Evidence | Status |
 |---|---|---|
-| Data Science portfolio | Public project index | Planned |
+| Panel econometrics | [Tax Aggressiveness Panel Econometrics Demo](https://github.com/lyvesmatufrj/tax-aggressiveness-panel-econometrics-demo) | Published |
+| Municipal data pipelines | [Municipal Panel Econometrics Demo](https://github.com/lyvesmatufrj/municipal-panel-econometrics-demo) | Published |
+| Text analytics and econometrics | [Audit Report Text Econometrics Demo](https://github.com/lyvesmatufrj/audit-report-text-econometrics-demo) | Published |
 | Porous media research | Scientific computing and generative modeling work | In progress |
 | Teaching and academic consulting | Mathematics, statistics and applied programming materials | Active |
 
