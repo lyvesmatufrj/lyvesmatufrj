@@ -2,7 +2,7 @@
 
 Applied Mathematics student at UFRJ focused on Data Science, Statistical Modeling, Machine Learning and Scientific Computing.
 
-I work across quantitative problem solving, reproducible analysis and technical education. My current interests include statistical modeling, machine learning evaluation, time series, scientific Python, and generative models for porous media.
+I build reproducible data pipelines for applied problems in econometrics, public data, document analytics and public health. My public demos use synthetic fixtures to preserve confidentiality while keeping the technical structure of real workflows: extraction, treatment, validation, modeling and methodological documentation.
 
 ## Main Areas
 
@@ -22,15 +22,16 @@ Python | R | SQL | Git | LaTeX | pandas | NumPy | scikit-learn | PyTorch | stats
 
 | Area | Evidence | Status |
 |---|---|---|
-| Panel econometrics | [Tax Aggressiveness Panel Econometrics Demo](https://github.com/lyvesmatufrj/tax-aggressiveness-panel-econometrics-demo) | Published |
+| Public health pipelines | [Public Health ICSAP Synthetic Pipeline Demo](https://github.com/lyvesmatufrj/public-health-icsap-synthetic-pipeline-demo) | Published |
 | Municipal data pipelines | [Municipal Panel Econometrics Demo](https://github.com/lyvesmatufrj/municipal-panel-econometrics-demo) | Published |
 | Text analytics and econometrics | [Audit Report Text Econometrics Demo](https://github.com/lyvesmatufrj/audit-report-text-econometrics-demo) | Published |
+| Panel econometrics | [Tax Aggressiveness Panel Econometrics Demo](https://github.com/lyvesmatufrj/tax-aggressiveness-panel-econometrics-demo) | Published |
 | Porous media research | Scientific computing and generative modeling work | In progress |
 | Teaching and academic consulting | Mathematics, statistics and applied programming materials | Active |
 
 ## Current Focus
 
-- Building a public portfolio with reproducible technical projects.
+- Consolidating a public portfolio with reproducible synthetic-data demos.
 - Organizing research and consulting work into clear evidence.
 - Improving professional materials: GitHub profile, CV, resume and portfolio page.
 
